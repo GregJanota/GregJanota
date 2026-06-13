@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Course Compass</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">University Course Compass</p>
+          <h1>Compare English-taught maths, CS, statistics and maths-finance degrees.</h1>
+          <p class="lede">A lightweight research app for a Polish IB applicant predicted 38 with 776 at HL. It captures modules, annual costs, scholarships, requirements, employment evidence, rankings and selectivity—always with sources.</p>
+        </div>
+        <div class="profile-card" id="profile"></div>
+      </section>
+      <section class="panel">
+        <h2>Build plan</h2>
+        <ol class="plan">
+          <li><strong>Data model:</strong> keep every field source-backed, date-stamped and easy to audit.</li>
+          <li><strong>Course shortlist:</strong> map eligible English-taught courses for the eight universities and allowed subject combinations.</li>
+          <li><strong>Comparison tools:</strong> filters, card summaries, sortable numeric fields and detailed source links.</li>
+          <li><strong>Evidence pass:</strong> replace placeholders with exact 2026/2027 fees, IB offers, employment metrics and rankings.</li>
+          <li><strong>Decision layer:</strong> add fit scoring, risk flags, application deadlines and notes for personal statement strategy.</li>
+        </ol>
+        <h3>Unclear / decisions needed</h3>
+        <ul class="unclear">
+          <li>Application year/intake: 2026, 2027 or later?</li>
+          <li>Should UK post-Brexit fee status be treated as international for all UK universities?</li>
+          <li>Preferred currency for comparison: EUR, GBP, PLN, or local currency plus converted total?</li>
+          <li>Should rankings use QS only, or also THE, Shanghai, Guardian/CUG and national rankings?</li>
+          <li>For acceptance rate, is offer rate acceptable where admit/enrolment rate is unpublished?</li>
+        </ul>
+      </section>
+      <section class="toolbar">
+        <input id="search" placeholder="Search university, course, city..." />
+        <select id="subject"></select>
+      </section>
+      <section class="grid" id="courses"></section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
